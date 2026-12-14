@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # QuizForge — Enterprise Full-Stack Online Quiz & Assessment System
 
 QuizForge is a production-grade, end-to-end full-stack online assessment management system built using Node.js, Express.js, MongoDB, Mongoose, Session Authentication (`express-session` with `connect-mongo`), Nodemailer, and Vanilla JavaScript with Bootstrap 5.
@@ -205,3 +206,7 @@ The server will start listening at: `http://localhost:5000`
 
 Frontend - `https://quizforge-assessment.netlify.app/admin/login.html`
 Backend - `https://quizforge-blz1.onrender.com`
+=======
+# Quizforge
+An interactive quiz application for testing knowledge and making learning fun through engaging quizzes.
+>>>>>>> 377a1ed002250aecee0c269a0b382c6717872496
